@@ -18,7 +18,11 @@ Welcome to the ProPFA wiki!
 
 ### References
 [1] Adje, Assale and Bouissou, Olivier and Goubault-Larrecq, Jean and Goubault, Eric and Putot, Sylvie, "_Static analysis of programs with imprecise probabilistic inputs_", Working Conference on Verified Software: Theories, Tools, and Experiments, 2013.
+
 [2] Bouissou, Olivier, et al., "_A generalization of p-boxes to affine arithmetic_", Journal of Computing, 2012.
+
 [3] Bouissou, Olivier, et al., "_Uncertainty Propagation Using Probabilistic Affine Forms and Concentration of Measure Inequalities_" International Conference on Tools and Algorithms for the Construction and Analysis of Systems, 2016.
+
 [4] Berleant, Daniel and Goodman-Strauss, Chaim, "_Bounding the results of arithmetic operations on random variables of unknown dependency using intervals_", Journal on Reliable Computing, 1998.
+
 [5] Auer, Ekaterina, et al., "_A verified matlab toolbox for the dempster-shafer theory_", Workshop on the Theory of Belief Functions, 2010.
